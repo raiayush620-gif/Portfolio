@@ -1,0 +1,6 @@
+{
+  "name": "Ayush Kumar Portfolio",
+  "description": "An ultra-premium, interactive personal portfolio website for Ayush Kumar, with live Netlify ZIP package export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
